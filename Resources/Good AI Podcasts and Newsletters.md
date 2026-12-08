@@ -1,4 +1,7 @@
-A live updating list of good ai podcasts and newsletters by swyx. Please feel free to PR your additions and I'll take a look.
+> [!NOTE]
+> **This list has moved to [Latent Space](https://latent.space/best/).** For current picks, see [AI podcasts](https://latent.space/best/podcasts/) and [AI newsletters](https://latent.space/best/newsletters/). Each guide includes a sample, publishing frequency and dated sources.
+>
+> I’m keeping the original list below as an archive. It’s no longer updated here.
 
 > this ended up being the best list — [Andrew Chen](https://twitter.com/andrewchen/status/1642626083962130432?s=46&t=90xQ8sGy63D2OtiaoGJuww)
 >
